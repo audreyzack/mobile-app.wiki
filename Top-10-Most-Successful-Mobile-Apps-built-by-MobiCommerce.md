@@ -1,2 +1,2 @@
 ![Mobile apps built by MobiCommerce](https://www.mobicommerce.net/wp-content/uploads/2017/07/top-10-apps.jpg)
-Be among the top Apps of MobiCommerce and uplift your sales through the MobileApp… http://bit.ly/2vvjvFR
+Be among the top Apps of MobiCommerce and uplift your sales through the Mobile App… http://bit.ly/2vvjvFR
